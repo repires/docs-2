@@ -52,8 +52,10 @@
         - Example Scenarios: kubestellar/example-scenarios.md
         - Deploy Helm Charts Through a WDS: kubestellar/helm-through-wds.md
         - Third-party Integrations:
-            - ArgoCD to WDS: kubestellar/argo-to-wds1.md
             - Claude Code: kubestellar/claude-code.md
+            - Competitive Positioning: kubestellar/competitive-positioning.md
+            - ArgoCD to WDS: kubestellar/argo-to-wds1.md
+
         - Troubleshooting: kubestellar/troubleshooting.md
         - Known Issues:
             - Overview: kubestellar/known-issues.md
